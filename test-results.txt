@@ -1,0 +1,51 @@
+BUILD OK: reverse.c
+BUILD OK: my-cat.c
+BUILD OK: my-grep.c
+BUILD OK: my-unzip.c
+BUILD OK: my-zip.c
+BUILD OK: wish.c
+
+PROJECT 1
+PASS: stdin
+PASS: input file
+PASS: output file
+PASS: same file
+PASS: hard link
+PASS: missing input
+PASS: invalid output
+PASS: too many arguments
+PASS: long lines
+PASS: many lines
+PASS: empty input
+
+PROJECT 2
+PASS: cat multiple files
+PASS: cat no args
+PASS: cat missing
+PASS: grep case sensitive / multiple files
+PASS: grep stdin
+PASS: grep long line
+PASS: grep no args
+PASS: grep missing
+PASS: zip exact binary / cross-file run
+PASS: zip no args
+PASS: unzip round trip
+PASS: unzip multiple files
+PASS: unzip no args
+PASS: unzip truncated record
+
+PROJECT 3
+PASS: interactive prompt
+PASS: batch and arguments
+PASS: cd and pwd
+PASS: path empty and reset
+PASS: redirection without whitespace
+PASS: redirect stderr
+PASS: invalid redirection
+PASS: invalid builtins and command
+PASS: missing batch
+PASS: too many args
+PASS: parallel commands
+Parallel elapsed: 1.00 s
+
+ALL REGRESSION TESTS PASSED

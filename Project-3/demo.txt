@@ -1,0 +1,6 @@
+$ ./wish
+wish> hello world
+wish> /tmp/lutdemo
+wish> wish> saved
+wish> An error has occurred
+wish> 

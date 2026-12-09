@@ -1,0 +1,8 @@
+$ printf "hello\\nthis\\nis\\na file\\n" | ./reverse
+a file
+is
+this
+hello
+$ ./reverse missing
+error: cannot open file 'missing'
+exit status: 1

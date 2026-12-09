@@ -1,0 +1,12 @@
+$ ./my-cat a
+foo
+Foo
+barfood
+$ ./my-grep foo a
+foo
+barfood
+$ ./my-zip b c > data.z
+$ od -An -tx1 data.z
+ 06 00 00 00 61 03 00 00 00 62
+$ ./my-unzip data.z
+aaaaaabbb
